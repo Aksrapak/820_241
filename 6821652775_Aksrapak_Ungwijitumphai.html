@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ลงทะเบียนข้อมูลส่วนบุคคล</title>
+</head>
+<body>
+    <h1>ลงทะเบียนข้อมูลส่วนบุคคล</h1>
+    <form>
+        <fieldset>
+             <p>
+                <label for="username">คำนำหน้า *</label><br>
+                <input type="text" id="username" name="username"
+                    placeholder="เช่น นาย นาง นางสาว"
+                    required minlength="4" maxlength="20"
+                    pattern="[a-zA-Z0-9_]+"
+                    title="ใช้ได้เฉพาะ a-z, 0-9 และ _ ความยาว 4-20 ตัว">
+            </p>
+        
+
+        
+        </fieldset>
+        <fieldset>
+            <p>
+                <label for="ชื่อจริง(ภาษาอังกฤษ)">ชื่อ *</label><br>
+                <input type="text" id="ชื่อจริง(ภาษาอังกฤษ)" name="ชื่อจริง(ภาษาอังกฤษ)" required>
+            </p>
+            <p>
+                <label for="นามสกุล (ภาษาอังกฤษ)">นามสกุล *</label><br>
+                <input type="text" id="นามสกุล (ภาษาอังกฤษ)" name="นามสกุล (ภาษาอังกฤษ)" required>
+            </p>
+             <p>
+                <label for="birthdate">วันเกิด</label><br>
+                <input type="date" id="birthdate" name="birthdate"
+                    min="1950-01-01" max="2010-12-31">
+            </p>
+
+            <!-- radio เลือกได้ข้อเดียว เพราะใช้ name เดียวกัน -->
+            <p>เพศ<br>
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">ชาย</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">หญิง</label>
+                <input type="radio" id="other" name="gender" value="other" checked>
+                <label for="other">ไม่ระบุ</label>
+            </p>
+             <p>
+                <label for="phone">เบอร์โทรศัพท์</label><br>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="0812345678" pattern="0[0-9]{9}"
+                    title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+            </p>
+            <label for="email">อีเมล:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+           
+        </fieldset>
+       
+
+    </form>
+</body>
+</html>
